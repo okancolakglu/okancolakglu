@@ -9,7 +9,7 @@ back to their source.
 
 🎯 **Open to internship and junior developer roles** in backend, AI engineering and fintech.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Okan%20%C3%87olako%C4%9Flu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/okan-%C3%A7olako%C4%9Flu-650932456)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Okan%20%C3%87olako%C4%9Flu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/okancolakoglu)
 
 ---
 
